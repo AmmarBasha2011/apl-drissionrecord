@@ -1,0 +1,20 @@
+{
+  "name": "drissionrecord",
+  "package": "DrissionRecord",
+  "version": "1.0.0",
+  "title": "مكتبة drissionrecord — مكتبة DrissionRecord للغة APL للغة APL",
+  "description": "مكتبة DrissionRecord للغة APL. كلمات عربية للغة APL تلف حزمة DrissionRecord.",
+  "entry": "drissionrecord_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "DrissionRecord"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "drissionrecord"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-drissionrecord"
+}
