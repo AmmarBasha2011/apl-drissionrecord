@@ -3,7 +3,7 @@
  "package": "DrissionRecord",
  "version": "1.0.0",
  "title": "مكتبة drissionrecord للغة APL",
- "description": "مكتبة DrissionRecord للغة APL. كلمات عربية للغة APL تلف حزمة DrissionRecord.",
+ "description": "تسجيل البيانات في صفوف وأعمدة بأسماء عربية: إحداثيات الخلية وقيمها.",
  "entry": "drissionrecord_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
